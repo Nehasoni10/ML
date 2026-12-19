@@ -1,0 +1,6 @@
+{
+  "name": "Pattern Lab",
+  "description": "A gamified, hands-on introduction to machine learning with five interactive visual labs, mastery quizzes, XP progression, and a quick sprint review mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
